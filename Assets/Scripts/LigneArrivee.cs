@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using TMPro;
 using UnityEngine.SceneManagement;
@@ -7,10 +8,14 @@ public class LigneArrivee : MonoBehaviour
     [Header("Interface")]
     public GameObject panneauVictoire;
     public TMP_Text texteTemps;
+    public TMP_Text meilleurScore;   // affiche le meilleur temps
+    public TMP_Text record;          // affiche "Nouveau record !"
     public TMP_Text texteChrono;
 
     [Header("Réglage")]
     public float marge = 0.15f;
+
+    private const string CLE_MEILLEUR = "MeilleurTemps";
 
     private float temps;
     private bool arrive = false;
@@ -19,8 +24,6 @@ public class LigneArrivee : MonoBehaviour
 
     void Start()
     {
-        Debug.Log("LigneArrivee : script démarré");
-
         if (panneauVictoire != null)
             panneauVictoire.SetActive(false);
 
@@ -72,15 +75,41 @@ public class LigneArrivee : MonoBehaviour
         Rigidbody2D rb = joueur.GetComponent<Rigidbody2D>();
         if (rb != null) rb.linearVelocity = Vector2.zero;
 
+        // Le plus petit temps est le meilleur
+        bool nouveauRecord = false;
+        float meilleur = PlayerPrefs.GetFloat(CLE_MEILLEUR, float.MaxValue);
+
+        if (temps < meilleur)
+        {
+            meilleur = temps;
+            PlayerPrefs.SetFloat(CLE_MEILLEUR, meilleur);
+            PlayerPrefs.Save();
+            nouveauRecord = true;
+        }
+
         if (panneauVictoire != null)
             panneauVictoire.SetActive(true);
 
         if (texteTemps != null)
             texteTemps.text = "Temps : " + temps.ToString("F2") + " s";
+
+        if (meilleurScore != null)
+            meilleurScore.text = "Meilleur temps : " + meilleur.ToString("F2") + " s";
+
+        if (record != null)
+            record.text = nouveauRecord ? "Nouveau record !" : "";
     }
 
     public void Rejouer()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    }
+
+    // Optionnel : bouton pour remettre le record à zéro
+    public void ResetRecord()
+    {
+        PlayerPrefs.DeleteKey(CLE_MEILLEUR);
+        PlayerPrefs.Save();
+        Debug.Log("Record effacé");
     }
 }
