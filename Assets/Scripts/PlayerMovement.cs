@@ -9,6 +9,11 @@ public class PlayerMovement : MonoBehaviour
     private float jumpingPower = 16f;
     private bool isFacingRight = true;
 
+    InputAction MoveAction;
+
+    InputAction JumpAction;
+
+
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private Transform groundCheck;
     [SerializeField] private LayerMask groundLayer;
@@ -17,30 +22,16 @@ public class PlayerMovement : MonoBehaviour
     {
         horizontal = 0f;
 
-        if (Keyboard.current != null)
+        horizontal = MoveAction.ReadValue<Vector2>().x;
+
+        if (JumpAction.ReadValue<float>() == 1 && IsGrounded())
         {
-            if (Keyboard.current.leftArrowKey.isPressed ||
-                Keyboard.current.aKey.isPressed ||
-                Keyboard.current.qKey.isPressed)
-            {
-                horizontal = -1f;
-            }
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpingPower);
+        }
 
-            if (Keyboard.current.rightArrowKey.isPressed ||
-                Keyboard.current.dKey.isPressed)
-            {
-                horizontal = 1f;
-            }
-
-            if (Keyboard.current.spaceKey.wasPressedThisFrame && IsGrounded())
-            {
-                rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpingPower);
-            }
-
-            if (Keyboard.current.spaceKey.wasReleasedThisFrame && rb.linearVelocity.y > 0f)
-            {
-                rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * 0.5f);
-            }
+        if (JumpAction.WasReleasedThisFrame())
+        {
+            rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * 0.5f);
         }
 
         Flip();
@@ -71,5 +62,10 @@ public class PlayerMovement : MonoBehaviour
             localScale.x *= -1f;
             transform.localScale = localScale;
         }
+    }
+    private void Awake()
+    {
+        MoveAction = InputSystem.actions.FindAction("Player/Move");
+        JumpAction = InputSystem.actions.FindAction("Player/Jump");
     }
 }
