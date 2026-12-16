@@ -480,6 +480,63 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+--- !u!1001 &1989398612
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2952761290905699538, guid: 818789647238f554e8de0c8407a02dd5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.286624
+      objectReference: {fileID: 0}
+    - target: {fileID: 2952761290905699538, guid: 818789647238f554e8de0c8407a02dd5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -5.16
+      objectReference: {fileID: 0}
+    - target: {fileID: 2952761290905699538, guid: 818789647238f554e8de0c8407a02dd5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2952761290905699538, guid: 818789647238f554e8de0c8407a02dd5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2952761290905699538, guid: 818789647238f554e8de0c8407a02dd5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2952761290905699538, guid: 818789647238f554e8de0c8407a02dd5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2952761290905699538, guid: 818789647238f554e8de0c8407a02dd5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2952761290905699538, guid: 818789647238f554e8de0c8407a02dd5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2952761290905699538, guid: 818789647238f554e8de0c8407a02dd5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2952761290905699538, guid: 818789647238f554e8de0c8407a02dd5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3321019322997106027, guid: 818789647238f554e8de0c8407a02dd5, type: 3}
+      propertyPath: m_Name
+      value: DeathZone
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 818789647238f554e8de0c8407a02dd5, type: 3}
 --- !u!114 &2065113091 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 4078022778495422196, guid: 1a2036b9f27d5bb4abd30a73f0d509c8, type: 3}
@@ -816,3 +873,4 @@ SceneRoots:
   - {fileID: 6799735009084943229}
   - {fileID: 6245399583607658960}
   - {fileID: 4200070023534977039}
+  - {fileID: 1989398612}
