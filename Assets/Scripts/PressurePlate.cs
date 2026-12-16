@@ -10,15 +10,13 @@ public class PressurePlate : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             objectToActivate.GetComponent<IActivable>().Activate();
-            
         }
-
     }
     private void OnTriggerExit2D(Collider2D collision)
     {
         if (collision.CompareTag("Player"))
         {
-            objectToActivate.GetComponent<IActivable>().Activate();
+            objectToActivate.GetComponent<IActivable>().Deactivate();
         }
     }
 }

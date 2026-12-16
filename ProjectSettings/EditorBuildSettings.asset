@@ -6,7 +6,19 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: 0926597379c1d3446a155199d0cf1aa8
+  - enabled: 1
     path: Assets/Ligne Arrivee/Ligne Arrivee.unity
     guid: f16b7d16a9bb08045a0cf97dba050922
+  - enabled: 1
+    path: Assets/Scenes/GameTest.unity
+    guid: 74fe0f11a4b408a40914f3ed7547bed4
+  - enabled: 1
+    path: Assets/Scenes/Level 1.unity
+    guid: cba548a199ad8d84a954b46827b04b18
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
