@@ -1,0 +1,471 @@
+fileFormatVersion: 2
+guid: 41e89f13c2d93674da2361378b8dfad2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6787321122473968191
+    second: trampo-Sheet_0
+  - first:
+      213: -1371082637746879720
+    second: trampo-Sheet_1
+  - first:
+      213: 2998472236437452651
+    second: trampo-Sheet_2
+  - first:
+      213: 1052975119284838327
+    second: trampo-Sheet_3
+  - first:
+      213: -4444376397698759131
+    second: trampo-Sheet_4
+  - first:
+      213: 2790574135798882485
+    second: trampo-Sheet_5
+  - first:
+      213: -3031614568818329196
+    second: trampo-Sheet_6
+  - first:
+      213: -177533534714946339
+    second: trampo-Sheet_7
+  - first:
+      213: 6881814607398514344
+    second: trampo-Sheet_8
+  - first:
+      213: -8928174446226027990
+    second: trampo-Sheet_9
+  - first:
+      213: 1752498822915866404
+    second: trampo-Sheet_10
+  - first:
+      213: 4730023788774413661
+    second: trampo-Sheet_11
+  - first:
+      213: 2006952610886483828
+    second: trampo-Sheet_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: trampo-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 0
+        width: 582
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f320191a998613e50800000000000000
+      internalID: 6787321122473968191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trampo-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 0
+        width: 582
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8134463fa9fe8fce0800000000000000
+      internalID: -1371082637746879720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trampo-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 0
+        width: 602
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67b9b9cc96bc9920800000000000000
+      internalID: 2998472236437452651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trampo-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 1949
+        y: 0
+        width: 582
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf1c46ca4bec9e00800000000000000
+      internalID: 1052975119284838327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trampo-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 2589
+        y: 0
+        width: 582
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 526090fa6376252c0800000000000000
+      internalID: -4444376397698759131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trampo-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 3229
+        y: 9
+        width: 582
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b06fa3346c1ab620800000000000000
+      internalID: 2790574135798882485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trampo-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 3869
+        y: 19
+        width: 582
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4993fa1ac9a8de5d0800000000000000
+      internalID: -3031614568818329196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trampo-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 4509
+        y: 9
+        width: 582
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddc9897d036498df0800000000000000
+      internalID: -177533534714946339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trampo-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 5149
+        y: 0
+        width: 582
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ae251c8ced118f50800000000000000
+      internalID: 6881814607398514344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trampo-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 5789
+        y: 0
+        width: 582
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a4af705a0c81480800000000000000
+      internalID: -8928174446226027990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trampo-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 6419
+        y: 0
+        width: 602
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fb031f460225810800000000000000
+      internalID: 1752498822915866404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trampo-Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 7069
+        y: 0
+        width: 582
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55db0d339b64a140800000000000000
+      internalID: 4730023788774413661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trampo-Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 7709
+        y: 0
+        width: 582
+        height: 301
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f7eec24c02adb10800000000000000
+      internalID: 2006952610886483828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      trampo-Sheet_0: 6787321122473968191
+      trampo-Sheet_1: -1371082637746879720
+      trampo-Sheet_10: 1752498822915866404
+      trampo-Sheet_11: 4730023788774413661
+      trampo-Sheet_12: 2006952610886483828
+      trampo-Sheet_2: 2998472236437452651
+      trampo-Sheet_3: 1052975119284838327
+      trampo-Sheet_4: -4444376397698759131
+      trampo-Sheet_5: 2790574135798882485
+      trampo-Sheet_6: -3031614568818329196
+      trampo-Sheet_7: -177533534714946339
+      trampo-Sheet_8: 6881814607398514344
+      trampo-Sheet_9: -8928174446226027990
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
