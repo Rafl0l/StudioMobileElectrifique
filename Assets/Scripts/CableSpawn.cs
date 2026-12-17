@@ -1,37 +1,66 @@
-using NUnit.Framework;
-using System;
-using UnityEngine;
 using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class CableSpawn : MonoBehaviour
 {
     [SerializeField] private GameObject boutCable;
+    [SerializeField] private GameObject baseCable; // point A, ne bouge jamais
+    [SerializeField] private List<GameObject> listeCable = new List<GameObject>();
+    [SerializeField] private float segmentLength = 0.25f;
+    [SerializeField] private int maxSegments = 200; // sécurité
+    [SerializeField] private int segmentsAuDepart = 10;
 
-    [SerializeField] private GameObject baseCable;
+    void Start() 
+    {
+        for (int i = 0; i < segmentsAuDepart; i++)
+            SpawnCable();
+    }
 
-    [SerializeField] private List<GameObject> listeCable = new List<GameObject>() ;
+
+    private void Update()
+    {
+        if (Keyboard.current.eKey.wasPressedThisFrame)
+            SpawnCable();
+    }
+
+
+
+// Extrémité du dernier segment située du côté de A
+private Vector2 GetEndNearBase()
+    {
+        GameObject last = listeCable[listeCable.Count - 1];
+        Vector2 basePos = baseCable.transform.position;
+
+        Vector2 endA = last.transform.TransformPoint(new Vector3(segmentLength / 2f, 0, 0));
+        Vector2 endB = last.transform.TransformPoint(new Vector3(-segmentLength / 2f, 0, 0));
+        return (endA - basePos).sqrMagnitude < (endB - basePos).sqrMagnitude ? endA : endB;
+    }
 
     [ContextMenu("SpawnCable")]
     private void SpawnCable()
     {
-        GameObject CableClone = Instantiate(boutCable, Vector3.zero, Quaternion.identity);
-        CableClone.transform.parent = baseCable.transform.parent;
-        CableClone.transform.localPosition = new Vector3(listeCable[listeCable.Count-1].transform.localPosition.x, -0.04f, 0);
-        HingeJoint2D cableJoint = CableClone.GetComponent<HingeJoint2D>();
-        cableJoint.connectedBody = listeCable[listeCable.Count-1].GetComponent<Rigidbody2D>();
-        baseCable.GetComponent<HingeJoint2D>().connectedBody = CableClone.GetComponent<Rigidbody2D>();
-        listeCable.Add(CableClone);       
-    }
+        GameObject last = listeCable[listeCable.Count - 1];
+        Vector2 basePos = baseCable.transform.position;
+        Vector2 lastEnd = GetEndNearBase();
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+        Vector2 dir = (basePos - lastEnd).normalized;
+        float angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
+        Vector2 center = lastEnd + dir * (segmentLength / 2f);
 
-    // Update is called once per frame
-    void Update()
-    {
-        
+        GameObject clone = Instantiate(boutCable, center, Quaternion.Euler(0, 0, angle),baseCable.transform.parent);
+        clone.layer = LayerMask.NameToLayer("Cable");
+
+        HingeJoint2D joint = clone.GetComponent<HingeJoint2D>();
+        joint.autoConfigureConnectedAnchor = false;
+        joint.anchor = new Vector2(-segmentLength / 2f, 0);
+        joint.connectedAnchor = last.transform.InverseTransformPoint(lastEnd);
+        joint.connectedBody = last.GetComponent<Rigidbody2D>();
+
+        HingeJoint2D baseJoint = baseCable.GetComponent<HingeJoint2D>();
+        baseJoint.autoConfigureConnectedAnchor = true;
+        baseJoint.connectedBody = clone.GetComponent<Rigidbody2D>();
+
+        listeCable.Add(clone);
     }
 }
