@@ -11,6 +11,8 @@ public class CableSpawn : MonoBehaviour
     [SerializeField] private int maxSegments = 200; // sécurité
     [SerializeField] private int segmentsAuDepart = 10;
 
+    public IReadOnlyList<GameObject> Segments => listeCable;
+
     void Start() 
     {
         for (int i = 0; i < segmentsAuDepart; i++)
@@ -18,7 +20,7 @@ public class CableSpawn : MonoBehaviour
     }
 
 
-    private void Update()
+    private void Update() // input pour faire apparaitre un bout de cable (pour l'instant "E")
     {
         if (Keyboard.current.eKey.wasPressedThisFrame)
             SpawnCable();
