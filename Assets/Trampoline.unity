@@ -131,6 +131,7 @@ GameObject:
   - component: {fileID: 19879034}
   - component: {fileID: 19879037}
   - component: {fileID: 19879036}
+  - component: {fileID: 19879038}
   m_Layer: 0
   m_Name: JumpPad
   m_TagString: Untagged
@@ -187,7 +188,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
+  m_Sprite: {fileID: 6787321122473968191, guid: 41e89f13c2d93674da2361378b8dfad2, type: 3}
   m_Color: {r: 1, g: 1, b: 0, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -207,8 +208,8 @@ Transform:
   m_GameObject: {fileID: 19879033}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -6.56, y: 0.09, z: 0}
-  m_LocalScale: {x: 1.9833, y: 0.31667, z: 1}
+  m_LocalPosition: {x: 1.5999998, y: -1.6, z: 0}
+  m_LocalScale: {x: 0.48, y: 0.64, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -226,7 +227,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::JumpPad
   jump_speed: 40
-  animator: {fileID: 0}
+  animator: {fileID: 19879038}
   IsJumpPad: 1
 --- !u!61 &19879037
 BoxCollider2D:
@@ -266,7 +267,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1, y: 1}
+    oldSize: {x: 5.8199997, y: 3.0188184}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -274,6 +275,28 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!95 &19879038
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 19879033}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: a51a444fdae18e645b748cc7530b4c34, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &216722786
 GameObject:
   m_ObjectHideFlags: 0
@@ -769,6 +792,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCollisions
   life: 3
+  delaiRedemarrage: 1
 --- !u!114 &897459409
 MonoBehaviour:
   m_ObjectHideFlags: 0
