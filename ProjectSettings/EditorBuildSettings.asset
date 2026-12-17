@@ -27,16 +27,10 @@ EditorBuildSettings:
     path: Assets/Scenes/Niveau/LevelCamion.unity
     guid: ecf7892d89f223743999190b99c0e7ce
   - enabled: 1
-    path: Assets/Scenes/GameTest.unity
-    guid: 74fe0f11a4b408a40914f3ed7547bed4
+    path: "Assets/Scenes/MenuS\xE9lection.unity"
+    guid: b320a5bd0e4d3e643beef4fa55b78994
   - enabled: 1
-    path: Assets/Scenes/Level 1.unity
-    guid: cba548a199ad8d84a954b46827b04b18
-  - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
-  - enabled: 1
-    path: Assets/Ligne Arrivee/Ligne Arrivee.unity
-    guid: f16b7d16a9bb08045a0cf97dba050922
+    path: Assets/Scenes/MenuPause.unity
+    guid: 5af62833a7a89ab419d0b3c9f21a5baf
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
