@@ -116,6 +116,6 @@ public class LigneArrivee : MonoBehaviour
 
     public void NiveauSuivant()
     {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);
+        SceneManager.LoadScene(SceneToLoad);
     }
 }
