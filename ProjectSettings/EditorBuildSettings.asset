@@ -9,8 +9,23 @@ EditorBuildSettings:
     path: Assets/Scenes/Menu.unity
     guid: 0926597379c1d3446a155199d0cf1aa8
   - enabled: 1
-    path: Assets/Ligne Arrivee/Ligne Arrivee.unity
-    guid: f16b7d16a9bb08045a0cf97dba050922
+    path: Assets/Scenes/Niveau/Niveau 1.unity
+    guid: 2a41930b9411980408eacbe0f49789cd
+  - enabled: 1
+    path: Assets/Scenes/Niveau/Niveau 2.unity
+    guid: b86c7f368a7889e41b9a0feb32956faa
+  - enabled: 1
+    path: Assets/Scenes/Niveau/Niveau 3.unity
+    guid: 5619ef539534e8045b1cf884a45e9e7c
+  - enabled: 1
+    path: Assets/Scenes/Niveau/Niveau 4.unity
+    guid: b81f73b49f1369e4393f5a5a4c4161e9
+  - enabled: 1
+    path: Assets/Scenes/Niveau/Niveau 5.unity
+    guid: daf24cb9872ff0247b0776f2254e16d4
+  - enabled: 1
+    path: Assets/Scenes/Niveau/LevelCamion.unity
+    guid: ecf7892d89f223743999190b99c0e7ce
   - enabled: 1
     path: Assets/Scenes/GameTest.unity
     guid: 74fe0f11a4b408a40914f3ed7547bed4
@@ -21,7 +36,7 @@ EditorBuildSettings:
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
-    path: Assets/Scenes/Niveau/Niveau 1.unity
-    guid: 2a41930b9411980408eacbe0f49789cd
+    path: Assets/Ligne Arrivee/Ligne Arrivee.unity
+    guid: f16b7d16a9bb08045a0cf97dba050922
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
