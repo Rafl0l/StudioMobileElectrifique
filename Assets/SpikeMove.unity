@@ -634,7 +634,7 @@ RectTransform:
   m_Children:
   - {fileID: 1330080072}
   - {fileID: 1588323742}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 1191023494}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
@@ -1183,6 +1183,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCollisions
   life: 3
+  delaiRedemarrage: 1
 --- !u!114 &1191023490
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1195,8 +1196,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8be304545661a7e4a8c6afbe9557bd74, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player_Movement
-  speed: 8
-  jumpingPower: 16
   rb: {fileID: 1191023492}
   groundCheck: {fileID: 735757222}
   groundLayer:
@@ -1348,6 +1347,7 @@ Transform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 152648430}
   - {fileID: 735757222}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -1586,7 +1586,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -1000488123586940352, guid: 15d6fdb162c0da141b6fad6b4cff4079, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1676,7 +1676,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: 2931083850590885768, guid: 110ce9015ab564e41b0e02eb3210b2ae, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -2129,6 +2129,5 @@ SceneRoots:
   - {fileID: 1191023494}
   - {fileID: 507207207}
   - {fileID: 1188390138}
-  - {fileID: 152648430}
   - {fileID: 744299076}
   - {fileID: 216614902}
