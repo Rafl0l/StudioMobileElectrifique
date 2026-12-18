@@ -773,6 +773,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 6439442221198564641, guid: d550dfa96e4e10e448df05d32e28fe99, type: 3}
+      propertyPath: jumpingPower
+      value: 40
+      objectReference: {fileID: 0}
     - target: {fileID: 6723954907788451740, guid: d550dfa96e4e10e448df05d32e28fe99, type: 3}
       propertyPath: m_SortingLayer
       value: 5
@@ -780,6 +784,18 @@ PrefabInstance:
     - target: {fileID: 6723954907788451740, guid: d550dfa96e4e10e448df05d32e28fe99, type: 3}
       propertyPath: m_SortingLayerID
       value: -1696396037
+      objectReference: {fileID: 0}
+    - target: {fileID: 7531012008657003555, guid: d550dfa96e4e10e448df05d32e28fe99, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7531012008657003555, guid: d550dfa96e4e10e448df05d32e28fe99, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7531012008657003555, guid: d550dfa96e4e10e448df05d32e28fe99, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7531012008657003555, guid: d550dfa96e4e10e448df05d32e28fe99, type: 3}
       propertyPath: m_LocalPosition.x
