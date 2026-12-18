@@ -55,6 +55,7 @@ public class PlayerCollisions : MonoBehaviour
             foreach (var sr in seg.GetComponentsInChildren<SpriteRenderer>())
                 sr.enabled = false;
 
+        GetComponent<PlayerMovement>().enabled = false;
         Invoke(nameof(RestartLevel), delaiRedemarrage);
     }
 
