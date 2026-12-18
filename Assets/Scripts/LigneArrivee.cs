@@ -1,3 +1,4 @@
+
 using UnityEngine;
 using TMPro;
 using UnityEngine.SceneManagement;
@@ -10,10 +11,10 @@ public class LigneArrivee : MonoBehaviour
     public TMP_Text meilleurScore;   // affiche le meilleur temps
     public TMP_Text record;          // affiche "Nouveau record !"
     public TMP_Text texteChrono;
-    public TMP_Text NivSuivant;
 
     [Header("Réglage")]
     public float marge = 0.15f;
+    public string SceneToLoad;
 
     private const string CLE_MEILLEUR = "MeilleurTemps";
 
@@ -21,7 +22,6 @@ public class LigneArrivee : MonoBehaviour
     private bool arrive = false;
     private PlayerMovement joueur;
     private Collider2D colliderJoueur;
-    public string SceneToLoad;
 
     void Start()
     {
@@ -104,14 +104,6 @@ public class LigneArrivee : MonoBehaviour
     public void Rejouer()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
-    }
-
-    // Optionnel : bouton pour remettre le record à zéro
-    public void ResetRecord()
-    {
-        PlayerPrefs.DeleteKey(CLE_MEILLEUR);
-        PlayerPrefs.Save();
-        Debug.Log("Record effacé");
     }
 
     public void NiveauSuivant()
