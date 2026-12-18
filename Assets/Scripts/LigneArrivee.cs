@@ -104,12 +104,4 @@ public class LigneArrivee : MonoBehaviour
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
-
-    // Optionnel : bouton pour remettre le record à zéro
-    public void ResetRecord()
-    {
-        PlayerPrefs.DeleteKey(CLE_MEILLEUR);
-        PlayerPrefs.Save();
-        Debug.Log("Record effacé");
-    }
 }
