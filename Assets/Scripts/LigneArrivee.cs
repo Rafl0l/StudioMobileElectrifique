@@ -11,11 +11,10 @@ public class LigneArrivee : MonoBehaviour
     public TMP_Text meilleurScore;   // affiche le meilleur temps
     public TMP_Text record;          // affiche "Nouveau record !"
     public TMP_Text texteChrono;
-    public TMP_Text NivSuivant;
 
     [Header("Réglage")]
     public float marge = 0.15f;
-    public int SceneToLoad;
+    public string SceneToLoad;
 
     private const string CLE_MEILLEUR = "MeilleurTemps";
 
