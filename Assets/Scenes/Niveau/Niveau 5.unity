@@ -889,6 +889,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 1375248468141305036, guid: c40c1951e6430a54eaa434a9b4cb6842, type: 3}
+      propertyPath: speed
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 1375248468141305036, guid: c40c1951e6430a54eaa434a9b4cb6842, type: 3}
+      propertyPath: jumpingPower
+      value: 24
+      objectReference: {fileID: 0}
     - target: {fileID: 1501852062040911891, guid: c40c1951e6430a54eaa434a9b4cb6842, type: 3}
       propertyPath: m_LocalScale.x
       value: 2.76
