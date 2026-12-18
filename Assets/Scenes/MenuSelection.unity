@@ -389,7 +389,7 @@ MonoBehaviour:
       m_Calls:
       - m_Target: {fileID: 185497690}
         m_TargetAssemblyTypeName: GameMenu, Assembly-CSharp
-        m_MethodName: NivSelect
+        m_MethodName: MenuSelect
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}

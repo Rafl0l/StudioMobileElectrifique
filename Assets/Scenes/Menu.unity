@@ -272,7 +272,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameMenu
   Niv: 0
-  Nive: 99
 --- !u!1 &445188319
 GameObject:
   m_ObjectHideFlags: 0
