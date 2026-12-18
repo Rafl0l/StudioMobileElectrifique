@@ -3,10 +3,12 @@ using UnityEngine.SceneManagement;
 
 public class GameMenu : MonoBehaviour
 {
+    [SerializeField] public int Niv;
     public void MenuSelect()
     {
-        SceneManager.LoadScene(0);
+        SceneManager.LoadScene(Niv);
     }
+    
     public void NivSelect()
     {
         SceneManager.LoadScene(7);
