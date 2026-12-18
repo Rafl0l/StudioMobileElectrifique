@@ -1599,7 +1599,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Niveau 6
+  m_text: Niveau 99
   m_TextDirection: 0
   m_fontAsset: {fileID: 11400000, guid: e59bde867a02765469ddb05d2488f4de, type: 2}
   m_sharedMaterial: {fileID: 7504829464354243211, guid: e59bde867a02765469ddb05d2488f4de, type: 2}
