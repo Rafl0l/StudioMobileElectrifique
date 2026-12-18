@@ -374,6 +374,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 768249742}
     - target: {fileID: 7225640867120476606, guid: d282c7705ee6a0941b024ad585018515, type: 3}
+      propertyPath: SceneToLoad
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7225640867120476606, guid: d282c7705ee6a0941b024ad585018515, type: 3}
       propertyPath: texteChrono
       value: 
       objectReference: {fileID: 768249744}

@@ -2188,7 +2188,7 @@ PrefabInstance:
       objectReference: {fileID: 1255302773}
     - target: {fileID: 7225640867120476606, guid: d282c7705ee6a0941b024ad585018515, type: 3}
       propertyPath: SceneToLoad
-      value: Niveau 6
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7225640867120476606, guid: d282c7705ee6a0941b024ad585018515, type: 3}
       propertyPath: texteChrono

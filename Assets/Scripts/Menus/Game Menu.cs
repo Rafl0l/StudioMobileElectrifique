@@ -1,20 +1,14 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Runtime.CompilerServices;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
 public class GameMenu : MonoBehaviour
 {
-    [SerializeField] private string gameSceneName;
-
-    public void Play()
+    [SerializeField] public int Niv;
+    public void MenuSelect()
     {
-    SceneManager.LoadScene(gameSceneName);
-    }
-
-    public void Quit()
-    {
-        Application.Quit();
-    }
-
+        SceneManager.LoadScene(Niv);
+    }    
 }
