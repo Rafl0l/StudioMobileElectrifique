@@ -29,7 +29,7 @@ RectTransform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 3.8097284, y: 3.8413491, z: 3.8097284}
+  m_LocalScale: {x: 2.43, y: 2.43, z: 2.43}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 6105242952298570749}
@@ -283,7 +283,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1107201614377919557, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.0635568
+      value: 1.0813183
       objectReference: {fileID: 0}
     - target: {fileID: 1107201614377919557, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
       propertyPath: m_LocalScale.y
@@ -411,7 +411,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2998647453784757883, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -600
+      value: -535
       objectReference: {fileID: 0}
     - target: {fileID: 2998647453784757883, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -551,15 +551,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8246080112419830731, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
       propertyPath: m_LocalScale.x
-      value: 3.5778818
+      value: 2.43
       objectReference: {fileID: 0}
     - target: {fileID: 8246080112419830731, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
       propertyPath: m_LocalScale.y
-      value: 3.5778818
+      value: 2.43
       objectReference: {fileID: 0}
     - target: {fileID: 8246080112419830731, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
       propertyPath: m_LocalScale.z
-      value: 3.5778818
+      value: 2.43
       objectReference: {fileID: 0}
     - target: {fileID: 8246080112419830731, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
       propertyPath: m_AnchoredPosition.x
@@ -568,6 +568,10 @@ PrefabInstance:
     - target: {fileID: 8246080112419830731, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: -200
+      objectReference: {fileID: 0}
+    - target: {fileID: 8246080112419830731, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8743197991606570720, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
       propertyPath: m_fontSize
