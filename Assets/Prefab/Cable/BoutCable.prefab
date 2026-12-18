@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 5246333790835181704}
   - component: {fileID: 9042236633577722488}
   - component: {fileID: -7080908727813758497}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: BoutCable
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -154,10 +154,10 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.2
+  m_Mass: 0.1
   m_LinearDamping: 0
-  m_AngularDamping: 0.01
-  m_GravityScale: 1.2
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2

@@ -11,25 +11,65 @@ public class CableSpawn : MonoBehaviour
     [SerializeField] private int maxSegments = 200; // sécurité
     [SerializeField] private int segmentsAuDepart = 10;
 
+    [Header("Joueur")]
+    [SerializeField] private Rigidbody2D joueurRb;
+    [SerializeField] private Vector2 pointAttache = Vector2.zero;
+
+    [Header("Rappel doux")]
+    [SerializeField] private float raideur = 8f;
+    [SerializeField] private float forceMaxRappel = 15f;
+
     public IReadOnlyList<GameObject> Segments => listeCable;
 
-    void Start() 
+    [Header("Rupture")]
+    [SerializeField] private PlayerCollisions joueurMort;  // le script de mort du joueur
+    [SerializeField] private float excesMort = 0.5f;       // étirement (en unités) à partir duquel ça devient mortel
+    [SerializeField] private float dureeTension = 0.3f;    // temps tendu avant de mourir (évite les morts injustes)
+    private float tempsTendu;
+
+    void Start()
     {
         for (int i = 0; i < segmentsAuDepart; i++)
             SpawnCable();
     }
 
-
-    private void Update() // input pour faire apparaitre un bout de cable (pour l'instant "E")
+    void Update() // pour l'instant : touche E
     {
         if (Keyboard.current.eKey.wasPressedThisFrame)
             SpawnCable();
     }
 
+    void FixedUpdate()
+    {
+        if (listeCable.Count == 0 || joueurRb == null) return;
 
+        // Le segment 0 suit le joueur (le joueur tire le câble)
+        Rigidbody2D tete = listeCable[0].GetComponent<Rigidbody2D>();
+        tete.MovePosition(joueurRb.position + pointAttache);
 
-// Extrémité du dernier segment située du côté de A
-private Vector2 GetEndNearBase()
+        // Étirement du câble
+        Vector2 versA = (Vector2)baseCable.transform.position - joueurRb.position;
+        float exces = versA.magnitude - listeCable.Count * segmentLength;
+
+        // Rappel doux si le câble est trop étiré
+        if (exces > 0f)
+            joueurRb.AddForce(versA.normalized * Mathf.Min(exces * raideur, forceMaxRappel));
+
+        // Câble trop tendu trop longtemps : le joueur perd
+        if (exces > excesMort)
+        {
+            tempsTendu += Time.fixedDeltaTime;
+            if (tempsTendu >= dureeTension && joueurMort != null)
+                joueurMort.TakeDamages(3);
+        }
+        else
+        {
+            tempsTendu = 0f;
+        }
+    }
+
+    // Extrémité du dernier segment située du côté de A
+    private Vector2 GetEndNearBase()
     {
         GameObject last = listeCable[listeCable.Count - 1];
         Vector2 basePos = baseCable.transform.position;
@@ -42,6 +82,8 @@ private Vector2 GetEndNearBase()
     [ContextMenu("SpawnCable")]
     private void SpawnCable()
     {
+        if (listeCable.Count >= maxSegments) return;
+
         GameObject last = listeCable[listeCable.Count - 1];
         Vector2 basePos = baseCable.transform.position;
         Vector2 lastEnd = GetEndNearBase();
@@ -50,7 +92,7 @@ private Vector2 GetEndNearBase()
         float angle = Mathf.Atan2(dir.y, dir.x) * Mathf.Rad2Deg;
         Vector2 center = lastEnd + dir * (segmentLength / 2f);
 
-        GameObject clone = Instantiate(boutCable, center, Quaternion.Euler(0, 0, angle),baseCable.transform.parent);
+        GameObject clone = Instantiate(boutCable, center, Quaternion.Euler(0, 0, angle), baseCable.transform.parent);
         clone.layer = LayerMask.NameToLayer("Cable");
 
         HingeJoint2D joint = clone.GetComponent<HingeJoint2D>();
