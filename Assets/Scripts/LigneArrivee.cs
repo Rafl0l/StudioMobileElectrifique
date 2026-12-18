@@ -14,7 +14,7 @@ public class LigneArrivee : MonoBehaviour
 
     [Header("Réglage")]
     public float marge = 0.15f;
-    public string SceneToLoad;
+    public int SceneToLoad;
 
     private const string CLE_MEILLEUR = "MeilleurTemps";
 
