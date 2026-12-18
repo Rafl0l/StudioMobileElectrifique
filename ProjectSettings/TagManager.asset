@@ -42,6 +42,21 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Background1
+    uniqueID: 3775286021
+    locked: 0
+  - name: Background2
+    uniqueID: 3630340087
+    locked: 0
+  - name: Background3
+    uniqueID: 2976814787
+    locked: 0
+  - name: Background4
+    uniqueID: 2736826783
+    locked: 0
+  - name: Game
+    uniqueID: 2598571259
+    locked: 0
   m_RenderingLayers:
   - Default
   m_MigratedRenderPipelines: []
