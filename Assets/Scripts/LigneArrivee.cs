@@ -14,6 +14,7 @@ public class LigneArrivee : MonoBehaviour
 
     [Header("Réglage")]
     public float marge = 0.15f;
+    public string SceneToLoad;
 
     private const string CLE_MEILLEUR = "MeilleurTemps";
 
@@ -103,5 +104,10 @@ public class LigneArrivee : MonoBehaviour
     public void Rejouer()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    }
+
+    public void NiveauSuivant()
+    {
+        SceneManager.LoadScene(SceneToLoad);
     }
 }
