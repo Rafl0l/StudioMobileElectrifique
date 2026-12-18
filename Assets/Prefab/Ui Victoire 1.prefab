@@ -282,6 +282,14 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1107201614377919557, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: -232.23
+      objectReference: {fileID: 0}
+    - target: {fileID: 1107201614377919557, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: -86.053
+      objectReference: {fileID: 0}
+    - target: {fileID: 1107201614377919557, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
       propertyPath: m_LocalScale.x
       value: 1.0813183
       objectReference: {fileID: 0}
@@ -295,11 +303,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1107201614377919557, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 12
+      value: 0.0009765625
       objectReference: {fileID: 0}
     - target: {fileID: 1107201614377919557, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -8
+      value: 0.000061035156
       objectReference: {fileID: 0}
     - target: {fileID: 1749739679127101995, guid: 0b5cd9af23a7adf43ba73df46375eeda, type: 3}
       propertyPath: m_Pivot.x
