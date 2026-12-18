@@ -27,18 +27,35 @@ public class CableSpawn : MonoBehaviour
     [SerializeField] private float dureeTension = 0.3f;    // temps tendu avant de mourir (évite les morts injustes)
     private float tempsTendu;
 
+
+    [Header("rallonger")]
+    [SerializeField] private float delaiEntreSegments = 0.1f; // plus petit = se déroule plus vite
+    private bool allonge;
+    private float prochainSegment;
+
+    public void SetAllonge(bool actif)
+    {
+        allonge = actif;
+    }
+
+
     void Start()
     {
         for (int i = 0; i < segmentsAuDepart; i++)
             SpawnCable();
     }
 
-    void Update() // pour l'instant : touche E
+    void Update()
     {
-        if (Keyboard.current.eKey.wasPressedThisFrame)
-            SpawnCable();
-    }
+        // Touche E maintenue (clavier, pour tester dans l'éditeur)
+        bool clavier = Keyboard.current != null && Keyboard.current.eKey.isPressed;
 
+        if ((allonge || clavier) && Time.time >= prochainSegment)
+        {
+            SpawnCable();
+            prochainSegment = Time.time + delaiEntreSegments;
+        }
+    }
     void FixedUpdate()
     {
         if (listeCable.Count == 0 || joueurRb == null) return;

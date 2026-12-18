@@ -10981,7 +10981,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9200536471230075052, guid: 89924218618cf2f4a943710f7f10f3b6, type: 3}
       propertyPath: segmentsAuDepart
-      value: 60
+      value: 130
       objectReference: {fileID: 0}
     - target: {fileID: 9200536471230075052, guid: 89924218618cf2f4a943710f7f10f3b6, type: 3}
       propertyPath: listeCable.Array.size
